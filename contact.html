@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+
+     <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="images/favcon.png">
+    
+    <section class="contact"></section>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <!-- Website icon on the left -->
+
+        <img src="images/favcon.png"
+             alt="Website icon"
+             class="nav-icon">
+
+            <h2>JUST TALKN</h2>
+
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+                <li><a href="videos.html">VIDEOS</a></li>                
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Contact Section -->
+    <main class="contact-container">
+
+        <h1>CONTACT ME</h1>
+        <p>Have a question or want to get in touch? Send me a message!</p>
+
+        <form action="talkman33825@gmail.com"
+              method="post"
+              enctype="text/plain">
+
+            <label for="name">YOUR NAME</label>
+            <input type="text" id="name" name="Name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">YOUR EMAIL</label>
+            <input type="email" id="email" name="Email"
+                   placeholder="Enter your email" required>
+
+            <label for="subject">SUBJECT</label>
+            <input type="text" id="subject" name="Subject"
+                   placeholder="Enter a subject" required>
+
+            <label for="message">WHAT DID YOU WANNA TALK ABOUT?</label>
+            <textarea id="message" name="Message"
+                      placeholder="Write your message here..."
+                      rows="5" required></textarea>
+
+            <button type="submit">SEND AWAY</button>
+
+        </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

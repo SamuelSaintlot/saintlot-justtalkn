@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="images/favcon.png">
+
+    <section class="home"></section>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <!-- Website icon on the left -->
+
+        <img src="images/favcon.png"
+             alt="Website icon"
+             class="nav-icon">
+
+            <h2>JUST TALKN</h2>
+
+            <ul>
+                <li><a href="index.html" class="active">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="videos.html">VIDEOS</a></li>
+                
+            </ul>
+        </nav>
+
+        <section class="home-banner">
+    <img src="images/banner.png" alt="JUST TALKN banner">
+</section>
+
+<!-- Welcome Section -->
+<section class="hero">
+    
+    </header>
+
+    <!-- Buttons to Use -->
+    <!-- Welcome Section -->
+    <section class="hero">
+        <h1>WHAT'S UP TALKNATION!</h1>
+        <p>EXPLORE THE VARIOUS CONTENT</p>
+        <a href="#videos" class="button">VIEW VIDEOS</a>
+    </section>
+
+    <!-- Image Gallery -->
+    <main id="projects">
+        <h2>RECENT EVENTS</h2>
+        <h3>Had an amazing photo shoot session with some of my friends displaying the possibility of 
+            creating merch for talknation . I was so thrilled on how these came out and I'm looking 
+            forward to being able to design more pieces in the future and hopefully be able to create some pieces for sale</h3>
+
+        <div class="image-gallery">
+            <img src="images/jt1.png"
+                 alt="Mountain landscape">
+
+            <img src="images/jt2.png"
+                 alt="Lake landscape">
+
+            <img src="images/jt3.png"
+                 alt="Nature scenery">
+
+            <img src="images/jt4.png"
+                 alt="Forest landscape">
+
+            <img src="images/jt5.png"
+                 alt="Coastal scenery">
+
+            <img src="images/jt6.png"
+                 alt="Outdoor landscape">
+        </div>
+    </main>
+
+
+    <main id="videos">
+    <div class="video-container">
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter videos by category">
+            <button type="button" class="filter-btn active" data-filter="all">All Videos</button>
+            <button type="button" class="filter-btn" data-filter="faith">Faith & Inspiration</button>
+            <button type="button" class="filter-btn" data-filter="vlogs">Campus & Vlogs</button>
+            <button type="button" class="filter-btn" data-filter="talks">TalkNation Episodes</button>
+        </div>
+
+        <!-- Live Filter Status Counter -->
+        <p class="filter-status" id="filterStatus">Showing all 13 videos</p>
+
+        <!-- Video Grid (9 Links Here) -->
+        <div class="video-grid">
+            <!-- Video 1 -->
+            <a href="https://youtu.be/cmYCWcXpdQc?si=XEH2Zh4SncVviQIb" target="_blank" rel="noopener noreferrer" class="video-card" data-category="faith">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail1.jpg" referrerpolicy="no-referrer" alt="JUSTTALKN EP 1 (WEEKLY CHECK IN)" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>JUSTTALKN EP 1 (WEEKLY CHECK IN)</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Faith & Inspiration</span>
+                </div>
+            </a>
+
+            <!-- Video 2 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="vlogs">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail2.jpg" referrerpolicy="no-referrer" alt="PHOTOSHOOT 01: THE VISION P2" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>PHOTOSHOOT 01: THE VISION P2</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Campus & Vlogs</span>
+                </div>
+            </a>
+
+            <!-- Video 3 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="vlogs">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail4.jpg" referrerpolicy="no-referrer" alt="PHOTOSHOOT 01: THE VISION P3" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>PHOTOSHOOT 01: THE VISION P3</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Campus & Vlogs</span>
+                </div>
+            </a>
+
+            <!-- Video 4 -->
+            <a href="https://youtu.be/cmYCWcXpdQc?si=XEH2Zh4SncVviQIb" target="_blank" rel="noopener noreferrer" class="video-card" data-category="vlogs">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail5.jpg" referrerpolicy="no-referrer" alt="PHOTOSHOOT 01: THE VISION P4" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>PHOTOSHOOT 01: THE VISION P4</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Campus & Vlogs</span>
+                </div>
+            </a>
+
+            <!-- Video 5 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="vlogs">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail2.jpg" referrerpolicy="no-referrer" alt="PHOTOSHOOT 01: THE VISION P1" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>PHOTOSHOOT 01: THE VISION P1</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Campus & Vlogs</span>
+                </div>
+            </a>
+
+            <!-- Video 6 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="faith">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail6.jpg" referrerpolicy="no-referrer" alt="The Mountain Moments" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>The Mountain Moments</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Faith & Inspiration</span>
+                </div>
+            </a>
+
+            <!-- Video 7 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="faith">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail7.jpg" referrerpolicy="no-referrer" alt="A TRAGEDY IN POLK COUNTY… (Oct 5, 2026)" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>A TRAGEDY IN POLK COUNTY… (Oct 5, 2026)</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">Faith & Inspiration</span>
+                </div>
+            </a>
+
+            <!-- Video 8 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="talks">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail9.jpg" referrerpolicy="no-referrer" alt="Red Zone 2026 “THE NEXT GENERATION ANSWERS” Pt: 2" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>Red Zone 2026 “THE NEXT GENERATION ANSWERS” Pt: 2</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">TalkNation Episodes</span>
+                </div>
+            </a>
+
+            <!-- Video 9 -->
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer" class="video-card" data-category="talks">
+                <div class="video-thumbnail-wrapper">
+                    <img src="images/thumbnail8.jpg" referrerpolicy="no-referrer" alt="RED ZONE 2026 “THE NEXT GENERATION ANSWERS”" onerror="this.onerror=null;this.src='https://youtube.com';">
+                    <div class="play-badge">&#9658;</div>
+                    <span class="yt-corner-badge">Watch on YouTube &#8599;</span>
+                </div>
+                <h3>RED ZONE 2026 “THE NEXT GENERATION ANSWERS”</h3>
+                <div class="card-footer">
+                    <span class="video-category-tag">TalkNation Episodes</span>
+                </div>
+            </a>
+
+            </a> <!-- Closes Video 9 -->
+
+        </div> <!-- Closes video-grid -->
+
+    </div> <!-- Closes video-container -->
+
+</main> <!-- Closes videos section -->
+
+<!-- VIDEO FILTER JAVASCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Get all filter buttons
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    // Get all video cards
+    const videoCards = document.querySelectorAll(".video-card");
+
+    // Get the video counter
+    const filterStatus = document.getElementById("filterStatus");
+
+    // Show total videos when page loads
+    filterStatus.textContent = "Showing all " + videoCards.length + " videos";
+
+    // Run when a filter button is clicked
+    filterButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            // Find the category selected
+            const selectedFilter = button.dataset.filter;
+
+            // Start the counter at zero
+            let visibleCount = 0;
+
+            // Check every video card
+            videoCards.forEach(function (card) {
+
+                // Read the category on the video
+                const category = card.dataset.category;
+
+                // Show videos matching the selected filter
+                if (selectedFilter === "all" || category === selectedFilter) {
+
+                    card.style.display = "";
+                    visibleCount++;
+
+                } else {
+
+                    // Hide videos that don't match
+                    card.style.display = "none";
+
+                }
+
+            });
+
+            // Remove active highlight from every button
+            filterButtons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+            // Highlight the clicked button
+            button.classList.add("active");
+
+            // Update the video counter
+            filterStatus.textContent = "Showing " + visibleCount + " videos";
+
+        });
+
+    });
+
+});
+</script>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 My Website. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
